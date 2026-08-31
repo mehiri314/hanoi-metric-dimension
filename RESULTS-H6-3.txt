@@ -1,0 +1,8 @@
+Reference command:
+  ./hanoi_metric --paper-h63 --quiet
+
+Expected output:
+Upper bound verified: {252,303,144,555,010,233,100} resolves H_6^3.
+Symmetry reduction verified: 52 canonical same-pattern cases checked.
+Lower bound verified: no resolving set of size 6 exists.
+Conclusion: mu(H_6^3) = 7.
