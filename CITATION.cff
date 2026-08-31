@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying mathematical note."
+title: "Hanoi Graph Metric Dimension"
+type: software
+authors:
+  - family-names: "Mehiri"
+    given-names: "El-Mehdi"
+repository-code: "https://github.com/mehiri314/hanoi-metric-dimension"
+license: MIT
+abstract: "General exact and verification code for resolving sets and metric dimension computations in p-peg Hanoi graphs H_p^n, including the exact verification of mu(H_6^3)=7."
+keywords:
+  - Tower of Hanoi
+  - Hanoi graph
+  - metric dimension
+  - resolving set
